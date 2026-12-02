@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+zaara_world.db
+.streamlit/secrets.toml
+.env
+*.db-wal
+*.db-shm
+*_backup_*.db
+backups/
